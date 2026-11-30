@@ -1,0 +1,14 @@
+Copyright (c) 2026 ZJLi2013
+
+The original written content of this repository — the summaries, key points
+and READMEs that the maintainer wrote — is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Code (tools/, llmprovider/, tests/) is licensed under the MIT License; see
+LICENSE.
+
+The works collected here remain the property of their original authors.
+Chinese translations, lecture summaries and audio derived from third-party
+works (the material under cs146s/ other than its README) are not covered by
+either license; they are shared for study and removed on request.
