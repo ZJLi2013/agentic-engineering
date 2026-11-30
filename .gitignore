@@ -1,0 +1,4 @@
+.env
+.cline_storage/
+__pycache__/
+*/audio_zh/

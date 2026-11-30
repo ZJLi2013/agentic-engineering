@@ -1,30 +1,15 @@
-# stanford_cs146s-The-Modern-Software-Dev
+# 收录
 
+网上好内容的中文整理：每个主题一个目录，内含原链接、精炼要点与中文译稿。根目录只放各主题共用的工具。
 
-cs146s 课程大纲  中文翻译
+## 主题
 
+- [cs146s](./cs146s/README.md)：Stanford CS146S 现代程序员之路，9 周大纲与中文译稿
+- [potato](./potato/README.md)：Lauren Tan「All Code Is Slop (Except Mine)」，用确定性约束与验证驯服 agent 产出的代码
 
-wk01 [大纲](./scheduler/wk01.md)  [中文](./transcripts_zh/wk01_zh.md)
-wk02 [大纲](./scheduler/wk02.md)  [中文](./transcripts_zh/wk02_zh.md)
-wk03 [大纲](./scheduler/wk03.md)  [中文](./transcripts_zh/wk03_zh.md)
-wk04 [大纲](./scheduler/wk04.md)  [中文](./transcripts_zh/wk04_zh.md)
-wk05 [大纲](./scheduler/wk05.md)  [中文](./transcripts_zh/wk05_zh.md)
-wk06 [大纲](./scheduler/wk06.md)  [中文](./transcripts_zh/wk06_zh.md)
-wk07 [大纲](./scheduler/wk07.md)  [中文](./transcripts_zh/wk07_zh.md)
-wk08 [大纲](./scheduler/wk08.md)  [中文](./transcripts_zh/wk08_zh.md)
-wk09 [大纲](./scheduler/wk09.md)  [中文](./transcripts_zh/wk09_zh.md)
+## 共用工具
 
-
----
-
-
-## 中文音频合成（Aliyun DashScope / Qwen3-TTS）
-
-[readme](./tools/readme.md)
-
-
-## 小宇宙播客链接
-
-斯坦福 CS146S 现代程序员之路 wk-01 
+- [tools](./tools/readme.md)：中文译稿转 mp3（DashScope Qwen3-TTS）
+- `llmprovider/`、`tests/`：TTS 客户端及其测试
 
 **侵删**

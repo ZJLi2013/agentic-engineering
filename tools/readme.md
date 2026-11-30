@@ -35,7 +35,7 @@ TTS_MAX_CHARS=800
 脚本会优先从 PATH 找 `ffmpeg`，如果当前 shell 没刷新 PATH，会尝试：
 `C:\Users\<you>\AppData\Local\Microsoft\WinGet\Links\ffmpeg.exe`
 
-## 3) 将 transcripts_zh 的 md 转 mp3（每文档一个 mp3）
+## 3) 将某个主题目录下 transcripts_zh 的 md 转 mp3（每文档一个 mp3）
 
 脚本：`tools/tts_synthesize_transcripts_zh.py`
 
@@ -44,7 +44,7 @@ TTS_MAX_CHARS=800
 只输出目录结构与 manifest/index，不调用 TTS：
 
 ```powershell
-python tools/tts_synthesize_transcripts_zh.py --dry-run --max-files 1 --max-segments-per-file 2
+python tools/tts_synthesize_transcripts_zh.py --transcripts-dir cs146s/transcripts_zh --out-dir cs146s/audio_zh --dry-run --max-files 1 --max-segments-per-file 2
 ```
 
 ### 3.2 生成单个文档（会产生费用）
@@ -52,23 +52,24 @@ python tools/tts_synthesize_transcripts_zh.py --dry-run --max-files 1 --max-segm
 以 `wk01_zh.md` 为例：
 
 ```powershell
-python tools/tts_synthesize_transcripts_zh.py --pattern wk01_zh.md --overwrite
+python tools/tts_synthesize_transcripts_zh.py --transcripts-dir cs146s/transcripts_zh --out-dir cs146s/audio_zh --pattern wk01_zh.md --overwrite
 ```
 
 输出：
-- `audio_zh/wk01_zh.mp3`：该文档的**单个合并 mp3**
-- `audio_zh/wk01_zh/seg_XXXX_XXXXXXXX.mp3`：分段 mp3（用于失败重试/降低单次输入长度）
-- `audio_zh/wk01_zh/manifest.json`：分段信息
-- `audio_zh/wk01_zh.concat.txt`：ffmpeg concat 临时文件（可删除）
+- `cs146s/audio_zh/wk01_zh.mp3`：该文档的**单个合并 mp3**
+- `cs146s/audio_zh/wk01_zh/seg_XXXX_XXXXXXXX.mp3`：分段 mp3（用于失败重试/降低单次输入长度）
+- `cs146s/audio_zh/wk01_zh/manifest.json`：分段信息
+- `cs146s/audio_zh/wk01_zh.concat.txt`：ffmpeg concat 临时文件（可删除）
 
 ### 3.3 全量生成所有 wk*_zh.md（会产生费用）
 
 ```powershell
-python tools/tts_synthesize_transcripts_zh.py --pattern wk*_zh.md --overwrite
+python tools/tts_synthesize_transcripts_zh.py --transcripts-dir cs146s/transcripts_zh --out-dir cs146s/audio_zh --pattern wk*_zh.md --overwrite
 ```
 
 ## 4) 常用参数
 
+- `--transcripts-dir` / `--out-dir`：必填，指向某个主题目录（如 `cs146s/transcripts_zh`、`cs146s/audio_zh`）
 - `--max-chars`：单次 TTS 输入字符上限（默认 `TTS_MAX_CHARS` 或 800）
 - `--max-files`：最多处理多少个 md
 - `--max-segments-per-file`：每个 md 最多生成多少段（省钱测试）

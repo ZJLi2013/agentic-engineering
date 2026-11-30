@@ -374,13 +374,13 @@ def main() -> None:
     )
     parser.add_argument(
         "--transcripts-dir",
-        default="transcripts_zh",
-        help="Input markdown directory (default: transcripts_zh)",
+        required=True,
+        help="Input markdown directory, e.g. cs146s/transcripts_zh",
     )
     parser.add_argument(
         "--out-dir",
-        default="audio_zh",
-        help="Output directory (default: audio_zh)",
+        required=True,
+        help="Output directory, e.g. cs146s/audio_zh",
     )
     parser.add_argument(
         "--max-chars",
