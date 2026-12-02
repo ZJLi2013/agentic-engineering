@@ -1,12 +1,14 @@
 # 把每次纠正变成确定性检查，才能信任 agent 写的代码
 
-- **原链接**：https://www.youtube.com/watch?v=O_zcc6Xl12g（原链接 `t=159s`，即关键时间点；按语速估计在「代码库是 agent 的主要输入」一段，未用字幕时间戳核对）
+- **原链接**：https://www.youtube.com/watch?v=O_zcc6Xl12g（原链接 `t=159s`，即关键时间点；对应 02:39，在「先从代码库开始」之前，转写稿 `[02:42]` 段）
 - **标题**：All Code Is Slop (Except Mine)
 - **演讲**：Lauren Tan（自称 Potato），SpaceXSI GrokBot 团队
 - **来源**：AI Engineer（YouTube），2026-11-14 发布，约 17.5 分钟
 - **收录**：2026-11-30
 - **标签**：AI 编码 agent、软件工程、形式化验证、代码库治理
 - **状态**：要点完成；未收全文译稿（见文末）
+- **相关**：[pstack-learn 技能清单](https://calvingit.github.io/pstack-learn/ref/skills.html)，pstack 插件 58 项技能的中文转述（入口 `/poteto-mode`；原文以 `cursor/plugins/pstack` 0.15.49 为准）
+- **实践**：[用 pstack 修复一次可重试通知](./lab/README.md)，包含可运行 starter、自动 grader、普通 Agent 对照、独立评审和纠正护栏
 
 ## 核心结论
 

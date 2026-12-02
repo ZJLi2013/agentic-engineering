@@ -7,7 +7,7 @@
 ## Topics
 
 - [cs146s](./cs146s/README.md): Stanford CS146S "The Modern Software Developer", 9-week outlines and Chinese translations
-- [potato](./potato/README.md): Lauren Tan, "All Code Is Slop (Except Mine)": taming agent-written code with deterministic constraints and verification
+- [pstack](./pstack/README.md): Lauren Tan, "All Code Is Slop (Except Mine)": taming agent-written code with deterministic constraints and verification
 
 To suggest an entry or report a mistake, see [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
 
