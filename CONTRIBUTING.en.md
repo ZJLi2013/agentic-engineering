@@ -6,7 +6,7 @@
 
 ## Suggest an entry
 
-Open an Issue with the link, or open a PR if you want to write it up yourself. An entry is a topic directory with one `README.md`; see [potato/README.md](potato/README.md) for an example:
+Open an Issue with the link, or open a PR if you want to write it up yourself. An entry is a topic directory with one `README.md`; see [pstack/README.md](pstack/README.md) for an example:
 
 - The title states the core takeaway, not the original title.
 - Metadata: original link, author and source, publication date, date added, tags. For video, list the key timestamp separately and strip `t=` from the link.

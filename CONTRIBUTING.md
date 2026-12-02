@@ -6,7 +6,7 @@
 
 ## 推荐一条收录
 
-开 Issue 贴链接即可；想自己整理就直接开 PR。一条收录是一个主题目录，里面一个 `README.md`，范例见 [potato/README.md](potato/README.md)：
+开 Issue 贴链接即可；想自己整理就直接开 PR。一条收录是一个主题目录，里面一个 `README.md`，范例见 [pstack/README.md](pstack/README.md)：
 
 - 标题写这条内容的核心结论，不写原标题。
 - 元信息：原链接、作者与来源、发布日期、收录日期、标签。视频的关键时间点单列，原链接去掉 `t=`。
