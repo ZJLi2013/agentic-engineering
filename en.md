@@ -8,6 +8,7 @@
 
 - [cs146s](./cs146s/README.md): Stanford CS146S "The Modern Software Developer", 9-week outlines and Chinese translations
 - [pstack](./pstack/README.md): Lauren Tan, "All Code Is Slop (Except Mine)": taming agent-written code with deterministic constraints and verification
+- [agent-swarm-architecture](./agent-swarm-architecture/README.md): gdymind, "How are systems of hundreds of long-running agents designed?": the minimal loop, swarm, memory and hillclimbing layers, with screenshots
 
 To suggest an entry or report a mistake, see [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
 

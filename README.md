@@ -9,6 +9,7 @@
 - [cs146s](./cs146s/README.md)：Stanford CS146S 现代程序员之路，9 周大纲与中文译稿
 - [pstack](./pstack/README.md)：Lauren Tan「All Code Is Slop (Except Mine)」，用确定性约束与验证驯服 agent 产出的代码
 - [anthropic-agent-infra](./anthropic-agent-infra/README.md)：从 Always-on Agent 到生产级 Runtime 的 7 个递进实践
+- [agent-swarm-architecture](./agent-swarm-architecture/README.md)：gdymind「几百个 Agent 长时间协作」，最小循环、swarm、memory、hillclimbing 四层架构，附截图
 
 想推荐内容或指出错误，见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
